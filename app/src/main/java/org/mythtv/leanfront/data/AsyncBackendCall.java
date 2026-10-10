@@ -910,8 +910,8 @@ public class AsyncBackendCall implements Runnable {
                                     }
                                 }
                             }
-                            if (doGetOnly)
-                                break;  // break from retries of fetch
+                            if (doGetOnly || found)
+                                break;  // No polling delay once the recording is available.
                             Thread.sleep(1000);
                         }
                         if (doGetOnly)
