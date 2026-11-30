@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Vis avspillingsfeil toast</string>
   <string name="pref_error_toast_desc">Melding når det er en midlertidig avspillingsfeil.</string>
   <string name="pref_title_lists">Alternativer for programliste</string>
-  <string name="pref_seq_orig_airdate">Sorter etter original luftdato</string>
+  <string name="pref_seq_orig_airdate">Sorter episoder etter opprinnelig sendedato</string>
   <string name="pref_seq_orig_airdate_desc">Når det ikke er merket av, Sorter etter opptaksdato</string>
-  <string name="pref_seq_rec_time">Dato/klokkeslett registrert</string>
-  <string name="pref_seq_descending">Sorter synkende</string>
+  <string name="pref_seq_multi_orig_airdate">Sorter flere titler etter opprinnelig premieredato</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Flertitler refererer til raden øverst i hver gruppe som inneholder alle programmene i gruppen. Når «Sorter etter opptaksdato» ikke er merket av</string>
+  <string name="pref_seq_descending">Sorter episoder synkende</string>
+  <string name="pref_seq_multi_descending">Sorter flere titler synkende</string>
   <string name="pref_seq_descending_desc">Når det ikke er merket av, Sorter stigende.</string>
   <string name="pref_hide_watched">Skjul sett programmer</string>
   <string name="pref_hide_watched_desc">Skjul viste programmer i hovedopptak og videolister</string>

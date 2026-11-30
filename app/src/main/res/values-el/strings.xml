@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Εμφάνιση τοστ σφάλματος αναπαραγωγής</string>
   <string name="pref_error_toast_desc">Στείλτε μήνυμα όταν υπάρχει προσωρινό σφάλμα αναπαραγωγής.</string>
   <string name="pref_title_lists">Επιλογές λίστας προγραμμάτων</string>
-  <string name="pref_seq_orig_airdate">Ταξινόμηση κατά την αρχική ημερομηνία προβολής</string>
+  <string name="pref_seq_orig_airdate">Ταξινόμηση επεισοδίων κατά ημερομηνία πρώτης προβολής</string>
   <string name="pref_seq_orig_airdate_desc">Όταν δεν είναι επιλεγμένο Ταξινόμηση κατά ημερομηνία εγγραφής</string>
-  <string name="pref_seq_rec_time">Ημερομηνία/Ώρα Καταγραφής</string>
-  <string name="pref_seq_descending">Ταξινόμηση Φθίνουσα</string>
+  <string name="pref_seq_multi_orig_airdate">Ταξινόμηση πολλών τίτλων κατά αρχική ημερομηνία προβολής</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Οι πολλαπλοί τίτλοι αναφέρονται στη γραμμή στο επάνω μέρος κάθε ομάδας που περιέχει όλα τα προγράμματα της ομάδας. Όταν δεν είναι επιλεγμένη η ταξινόμηση κατά ημερομηνία καταγραφής</string>
+  <string name="pref_seq_descending">Ταξινόμηση επεισοδίων με φθίνουσα σειρά</string>
+  <string name="pref_seq_multi_descending">Ταξινόμηση πολλαπλών τίτλων φθίνοντα</string>
   <string name="pref_seq_descending_desc">Όταν δεν είναι επιλεγμένο Ταξινόμηση Αύξουσα.</string>
   <string name="pref_hide_watched">Απόκρυψη προβολών</string>
   <string name="pref_hide_watched_desc">Απόκρυψη προβολών στις κύριες ηχογραφήσεις και λίστες βίντεο</string>

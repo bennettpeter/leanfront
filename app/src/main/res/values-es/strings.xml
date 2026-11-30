@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Mostrar brindis de error de reproducción</string>
   <string name="pref_error_toast_desc">Mensaje cuando hay un error de reproducción temporal.</string>
   <string name="pref_title_lists">Opciones de lista de programas</string>
-  <string name="pref_seq_orig_airdate">Ordenar por fecha de emisión original</string>
+  <string name="pref_seq_orig_airdate">Ordenar episodios por fecha de emisión original</string>
   <string name="pref_seq_orig_airdate_desc">Cuando no está marcado Ordenar por fecha de grabación</string>
-  <string name="pref_seq_rec_time">Fecha/hora de grabación</string>
-  <string name="pref_seq_descending">Orden descendiente</string>
+  <string name="pref_seq_multi_orig_airdate">Ordenar varios títulos por fecha de emisión original</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Los títulos múltiples se refieren a la fila situada en la parte superior de cada grupo que contiene todos los programas del grupo. Cuando no está marcada la opción «Ordenar por fecha de grabación»</string>
+  <string name="pref_seq_descending">Ordenar episodios en orden descendente</string>
+  <string name="pref_seq_multi_descending">Ordenar varios títulos en orden descendente</string>
   <string name="pref_seq_descending_desc">Cuando no está marcado, ordenar ascendente.</string>
   <string name="pref_hide_watched">Ocultar programas vistos</string>
   <string name="pref_hide_watched_desc">Ocultar programas vistos en listas principales de grabaciones y vídeos</string>

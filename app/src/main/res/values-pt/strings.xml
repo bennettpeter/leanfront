@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Mostrar notificação de erro de reprodução</string>
   <string name="pref_error_toast_desc">Mensagem quando há um erro temporário de reprodução.</string>
   <string name="pref_title_lists">Opções da lista de programas</string>
-  <string name="pref_seq_orig_airdate">Classificar por data de transmissão original</string>
+  <string name="pref_seq_orig_airdate">Ordenar episódios por data de emissão original</string>
   <string name="pref_seq_orig_airdate_desc">Quando desmarcado Classificar por data de gravação</string>
-  <string name="pref_seq_rec_time">Data/Hora Gravada</string>
-  <string name="pref_seq_descending">Classificar em ordem decrescente</string>
+  <string name="pref_seq_multi_orig_airdate">Ordenar vários títulos por data de emissão original</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Os multítulos referem-se à linha no topo de cada grupo que contém todos os programas do grupo. Quando não está assinalado Ordenar por data de gravação</string>
+  <string name="pref_seq_descending">Ordenar episódios por ordem decrescente</string>
+  <string name="pref_seq_multi_descending">Ordenar vários títulos por ordem decrescente</string>
   <string name="pref_seq_descending_desc">Quando desmarcado, classificar em ordem crescente.</string>
   <string name="pref_hide_watched">Ocultar programas assistidos</string>
   <string name="pref_hide_watched_desc">Ocultar programas assistidos nas listas principais de gravações e vídeos</string>

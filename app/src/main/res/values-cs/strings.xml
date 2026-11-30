@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Zobrazit toast s chybou přehrávání</string>
   <string name="pref_error_toast_desc">Zpráva, když dojde k dočasné chybě přehrávání.</string>
   <string name="pref_title_lists">Možnosti seznamu programů</string>
-  <string name="pref_seq_orig_airdate">Seřadit podle původního data vysílání</string>
+  <string name="pref_seq_orig_airdate">Seřadit epizody podle data původního vysílání</string>
   <string name="pref_seq_orig_airdate_desc">Když není zaškrtnuto Seřadit podle data záznamu</string>
-  <string name="pref_seq_rec_time">Datum/čas záznamu</string>
-  <string name="pref_seq_descending">Seřadit sestupně</string>
+  <string name="pref_seq_multi_orig_airdate">Seřadit více titulů podle původního data vysílání</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Vícenásobné názvy se vztahují na řádek v horní části každé skupiny, který obsahuje všechny programy v dané skupině. Když není zaškrtnuto Třídit podle data záznamu</string>
+  <string name="pref_seq_descending">Seřadit epizody sestupně</string>
+  <string name="pref_seq_multi_descending">Seřadit více titulů sestupně</string>
   <string name="pref_seq_descending_desc">Když není zaškrtnuto Seřadit vzestupně.</string>
   <string name="pref_hide_watched">Skrýt sledované pořady</string>
   <string name="pref_hide_watched_desc">Skrýt sledované pořady v hlavních seznamech nahrávek a videí</string>

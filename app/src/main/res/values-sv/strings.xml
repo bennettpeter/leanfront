@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Visa uppspelningsfel toast</string>
   <string name="pref_error_toast_desc">Meddelande när det finns ett tillfälligt uppspelningsfel.</string>
   <string name="pref_title_lists">Programlista Alternativ</string>
-  <string name="pref_seq_orig_airdate">Sortera efter original sändningsdatum</string>
+  <string name="pref_seq_orig_airdate">Sortera avsnitt efter ursprungligt sändningsdatum</string>
   <string name="pref_seq_orig_airdate_desc">När avmarkerat Sortera efter inspelningsdatum</string>
-  <string name="pref_seq_rec_time">Inspelat datum/tid</string>
-  <string name="pref_seq_descending">Sortera fallande</string>
+  <string name="pref_seq_multi_orig_airdate">Sortera flera titlar efter ursprungligt sändningsdatum</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Flertitlar avser raden högst upp i varje grupp som innehåller alla program i gruppen. När avmarkerat sorteras efter inspelningsdatum</string>
+  <string name="pref_seq_descending">Sortera avsnitt i fallande ordning</string>
+  <string name="pref_seq_multi_descending">Sortera flera titlar i fallande ordning</string>
   <string name="pref_seq_descending_desc">När avmarkerat Sortera stigande.</string>
   <string name="pref_hide_watched">Dölj sedda program</string>
   <string name="pref_hide_watched_desc">Dölj sedda program i huvudlistan över inspelningar och videor</string>

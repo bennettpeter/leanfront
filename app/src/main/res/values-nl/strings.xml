@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Toon afspeelfout toast</string>
   <string name="pref_error_toast_desc">Bericht als er een tijdelijke afspeelfout is.</string>
   <string name="pref_title_lists">Programmalijstopties</string>
-  <string name="pref_seq_orig_airdate">Sorteer op originele uitzenddatum</string>
+  <string name="pref_seq_orig_airdate">Afleveringen sorteren op oorspronkelijke uitzenddatum</string>
   <string name="pref_seq_orig_airdate_desc">Indien uitgeschakeld, sorteer op opnamedatum</string>
-  <string name="pref_seq_rec_time">Datum/tijd opgenomen</string>
-  <string name="pref_seq_descending">Sorteer aflopend</string>
+  <string name="pref_seq_multi_orig_airdate">Meerdere titels sorteren op oorspronkelijke uitzenddatum</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Meerdere titels verwijzen naar de rij bovenaan elke groep die alle programma\'s in de groep bevat. Wanneer niet aangevinkt: sorteren op opnamedatum</string>
+  <string name="pref_seq_descending">Afleveringen aflopend sorteren</string>
+  <string name="pref_seq_multi_descending">Meerdere titels aflopend sorteren</string>
   <string name="pref_seq_descending_desc">Wanneer niet aangevinkt, sorteer oplopend.</string>
   <string name="pref_hide_watched">Verberg bekeken programma\'s</string>
   <string name="pref_hide_watched_desc">Verberg bekeken programma\'s in de hoofdopname- en videolijsten</string>

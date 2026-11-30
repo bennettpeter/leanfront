@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Toast auf Wiedergabefehler anzeigen</string>
   <string name="pref_error_toast_desc">Meldung, wenn ein vorübergehender Wiedergabefehler vorliegt.</string>
   <string name="pref_title_lists">Programmlistenoptionen</string>
-  <string name="pref_seq_orig_airdate">Sortieren nach ursprünglichem Sendedatum</string>
+  <string name="pref_seq_orig_airdate">Folgen nach Erstausstrahlungsdatum sortieren</string>
   <string name="pref_seq_orig_airdate_desc">Wenn diese Option deaktiviert ist, nach Aufnahmedatum sortieren</string>
-  <string name="pref_seq_rec_time">Datum/Uhrzeit der Aufzeichnung</string>
-  <string name="pref_seq_descending">Absteigend sortieren</string>
+  <string name="pref_seq_multi_orig_airdate">Mehrere Titel nach Erstausstrahlungsdatum sortieren</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Mehrfachtitel beziehen sich auf die Zeile oben in jeder Gruppe, die alle Programme in der Gruppe enthält. Wenn nicht aktiviert: Sortieren nach Aufnahmedatum</string>
+  <string name="pref_seq_descending">Folgen absteigend sortieren</string>
+  <string name="pref_seq_multi_descending">Mehrere Titel absteigend sortieren</string>
   <string name="pref_seq_descending_desc">Wenn diese Option deaktiviert ist, aufsteigend sortieren.</string>
   <string name="pref_hide_watched">Gesehene Sendungen ausblenden</string>
   <string name="pref_hide_watched_desc">Verstecken Sie angesehene Sendungen in den Hauptaufzeichnungs- und Videolisten</string>

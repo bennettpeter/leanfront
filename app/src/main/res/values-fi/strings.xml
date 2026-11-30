@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Näytä toistovirheilmoitus</string>
   <string name="pref_error_toast_desc">Viesti, kun tapahtuu väliaikainen toistovirhe.</string>
   <string name="pref_title_lists">Ohjelmaluettelon asetukset</string>
-  <string name="pref_seq_orig_airdate">Lajittele alkuperäisen lähetyspäivämäärän mukaan</string>
+  <string name="pref_seq_orig_airdate">Lajittele jaksot alkuperäisen esityspäivän mukaan</string>
   <string name="pref_seq_orig_airdate_desc">Ei valittuna Lajittele tallennuspäivämäärän mukaan</string>
-  <string name="pref_seq_rec_time">Tallennuspäivämäärä/aika</string>
-  <string name="pref_seq_descending">Lajittele laskevasti</string>
+  <string name="pref_seq_multi_orig_airdate">Lajittele useita ohjelmia alkuperäisen esityspäivän mukaan</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Moniosaiset ohjelmat tarkoittavat kunkin ryhmän yläreunassa olevaa riviä, joka sisältää kaikki ryhmän ohjelmat. Kun valintaruutu ei ole valittuna, lajittelu tapahtuu tallennuspäivän mukaan</string>
+  <string name="pref_seq_descending">Lajittele jaksot laskevasti</string>
+  <string name="pref_seq_multi_descending">Lajittele useita nimikkeitä laskevasti</string>
   <string name="pref_seq_descending_desc">Ei valittuna Lajittele nousevasti.</string>
   <string name="pref_hide_watched">Piilota katsotut ohjelmat</string>
   <string name="pref_hide_watched_desc">Piilota katsotut ohjelmat päätallenteiden ja videoiden luetteloissa</string>

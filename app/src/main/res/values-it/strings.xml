@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Mostra avviso di errore di riproduzione</string>
   <string name="pref_error_toast_desc">Messaggio in caso di errore di riproduzione temporaneo.</string>
   <string name="pref_title_lists">Opzioni dell\'elenco dei programmi</string>
-  <string name="pref_seq_orig_airdate">Ordina per data di messa in onda originale</string>
+  <string name="pref_seq_orig_airdate">Ordina gli episodi per data di trasmissione originale</string>
   <string name="pref_seq_orig_airdate_desc">Quando deselezionato Ordina per data di registrazione</string>
-  <string name="pref_seq_rec_time">Data/ora registrata</string>
-  <string name="pref_seq_descending">Ordine decrescente</string>
+  <string name="pref_seq_multi_orig_airdate">Ordina i titoli multipli per data di trasmissione originale</string>
+  <string name="pref_seq_multi_orig_airdate_desc">I titoli multipli si riferiscono alla riga nella parte superiore di ogni gruppo che contiene tutti i programmi del gruppo. Quando non è selezionato Ordina per data di registrazione</string>
+  <string name="pref_seq_descending">Ordina episodi in ordine decrescente</string>
+  <string name="pref_seq_multi_descending">Ordina titoli multipli in ordine decrescente</string>
   <string name="pref_seq_descending_desc">Quando deselezionato ordina in modo crescente.</string>
   <string name="pref_hide_watched">Nascondi gli spettacoli guardati</string>
   <string name="pref_hide_watched_desc">Nascondi gli spettacoli guardati nelle registrazioni principali e negli elenchi dei video</string>

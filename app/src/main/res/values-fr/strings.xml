@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Afficher le toast d\'erreur de lecture</string>
   <string name="pref_error_toast_desc">Message lorsqu\'il y a une erreur de lecture temporaire.</string>
   <string name="pref_title_lists">Options de la liste des programmes</string>
-  <string name="pref_seq_orig_airdate">Trier par date de diffusion originale</string>
+  <string name="pref_seq_orig_airdate">Trier les épisodes par date de diffusion originale</string>
   <string name="pref_seq_orig_airdate_desc">Lorsque cette case n\'est pas cochée, trier par date d\'enregistrement</string>
-  <string name="pref_seq_rec_time">Date/heure d\'enregistrement</string>
-  <string name="pref_seq_descending">Trier par ordre décroissant</string>
+  <string name="pref_seq_multi_orig_airdate">Trier les titres multiples par date de diffusion originale</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Les titres multiples font référence à la ligne située en haut de chaque groupe qui contient tous les programmes du groupe. Lorsque la case n’est pas cochée, trier par date d’enregistrement</string>
+  <string name="pref_seq_descending">Trier les épisodes par ordre décroissant</string>
+  <string name="pref_seq_multi_descending">Trier les titres multiples par ordre décroissant</string>
   <string name="pref_seq_descending_desc">Lorsque cette case n\'est pas cochée, trier par ordre croissant.</string>
   <string name="pref_hide_watched">Masquer les émissions regardées</string>
   <string name="pref_hide_watched_desc">Masquer les émissions regardées dans les listes principales d\'enregistrements et de vidéos</string>

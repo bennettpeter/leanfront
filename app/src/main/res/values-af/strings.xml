@@ -58,10 +58,12 @@
   <string name="pref_error_toast">Wys terugspeelfoutroosterbrood</string>
   <string name="pref_error_toast_desc">Boodskap wanneer daar \'n tydelike terugspeelfout is.</string>
   <string name="pref_title_lists">Program Lys Opsies</string>
-  <string name="pref_seq_orig_airdate">Sorteer volgens oorspronklike lugdatum</string>
+  <string name="pref_seq_orig_airdate">Sorteer episodes volgens oorspronklike uitsaaidatum</string>
   <string name="pref_seq_orig_airdate_desc">Indien ongemerk Sorteer volgens aangetekende datum</string>
-  <string name="pref_seq_rec_time">Datum/tyd aangeteken</string>
-  <string name="pref_seq_descending">Sorteer aflopend</string>
+  <string name="pref_seq_multi_orig_airdate">Sorteer veelvuldige titels volgens oorspronklike uitsaaidatum</string>
+  <string name="pref_seq_multi_orig_airdate_desc">Multititels verwys na die ry bo-aan elke groep wat alle programme in die groep bevat. Wanneer ongemerk Sorteer volgens opnamedatum</string>
+  <string name="pref_seq_descending">Rangskik episodes in aflopende volgorde</string>
+  <string name="pref_seq_multi_descending">Sorteer veelvuldige titels aflopend</string>
   <string name="pref_seq_descending_desc">Wanneer ongemerk Sorteer stygend.</string>
   <string name="pref_hide_watched">Versteek gekykte programme</string>
   <string name="pref_hide_watched_desc">Versteek gekykte programme in hoofopnames en videolyste</string>
