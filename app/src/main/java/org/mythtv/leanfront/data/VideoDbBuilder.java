@@ -232,9 +232,8 @@ public class VideoDbBuilder {
                 callsign = programNode.getString(XMLTAGS_CALLSIGN);
                 category = programNode.getString(XMLTAG_CATEGORY);
                 airdate = programNode.getString(XMLTAG_AIRDATE);
-                starttime = programNode.getString(XMLTAG_STARTTIME);
-
                 String startTS = recordingNode.getString(XMLTAG_STARTTS);
+                starttime = startTS;
                 endtime = recordingNode.getString(XMLTAG_ENDTS);
                 long startTimeSecs = 0;
                 try {

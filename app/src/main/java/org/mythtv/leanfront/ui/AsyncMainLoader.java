@@ -288,13 +288,13 @@ public class AsyncMainLoader implements Runnable {
         orderby.append(COLUMN_TITLEMATCH).append(", ");
         if ("airdate".equals(seq)) {
             // +0 is used to convert the value to a number
-            orderby.append(COLUMN_SEASON).append("+0 ")
-                    .append(ascdesc).append(", ");
-            orderby.append(COLUMN_EPISODE).append("+0 ")
-                    .append(ascdesc).append(", ");
             orderby.append(COLUMN_AIRDATE).append(" ")
                     .append(ascdesc).append(", ");
             orderby.append(COLUMN_STARTTIME).append(" ")
+                    .append(ascdesc).append(", ");
+            orderby.append(COLUMN_SEASON).append("+0 ")
+                    .append(ascdesc).append(", ");
+            orderby.append(COLUMN_EPISODE).append("+0 ")
                     .append(ascdesc);
         } else {
             orderby.append(COLUMN_STARTTIME).append(" ")
