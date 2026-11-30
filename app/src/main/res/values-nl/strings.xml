@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Toon onlangs bekeken lijst</string>
   <string name="pref_show_recents_desc">Dit verschijnt alleen op het hoogste niveauscherm.</string>
   <string name="pref_recents_days">Aantal dagen in onlangs bekeken lijst</string>
+  <string name="pref_share_recents">Lijst met recent bekeken items back-uppen en delen</string>
+  <string name="pref_share_recents_desc">De lijst met recent bekeken items wordt geback-upt en gedeeld met andere Leanfront-instanties op dezelfde backend.</string>
   <string name="pref_recents_deleted">Voeg verwijderde opnamen toe aan de recente lijst</string>
   <string name="pref_recents_deleted_desc">Opnames die zijn gemarkeerd als "Verwijderd", maar nog niet fysiek verwijderd</string>
   <string name="pref_recents_watched">Neem bekeken programma\'s op in de recente lijst</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">Veel soorten video\'s, waaronder formaten die niet worden ondersteund door Android.</string>
   <string name="pref_title_idle_timeout">Time-out bij inactiviteit bij afspelen over minuten</string>
   <string name="pref_title_framerate_match">Overeenkomen met de originele framesnelheid</string>
-  <string name="pref_letterbox_black">Brievenbus Zwart Mat</string>
-  <string name="pref_letterbox_black_desc">Als dit niet is aangevinkt, gebruik dan Grijs Mat</string>
   <string name="pref_msg_needs_6_0">Vereist minimaal Android 6.0</string>
   <string name="pref_tweaks_title">Geavanceerd</string>
   <string name="pref_tweaks_desc">Lees de documentatie voordat u TS Search-pakketten wijzigt.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Merk kleur. Standaard leeg.</string>
   <string name="pref_color_card_sel">Geselecteerde kaartkleur. Standaard leeg.</string>
   <string name="pref_color_search_bn">Kleur van zoekknop. Standaard leeg.</string>
+  <string name="pref_color_letterbox">Matte kleur van brievenbus. Laat leeg voor standaard.</string>
   <string name="msg_invalid_num">Ongeldige waarde %1$s voor %3$s. %2$s vervangen.</string>
   <string name="msg_invalid_color">Ongeldige kleurwaarde %1$s voor %3$s. Vervanging van de standaardwaarde (%2$s). Ondersteunde formaten zijn: #RRGGBB, #AARRGGBB. De volgende namen worden ook geaccepteerd: red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Fout: geen verbinding met MythTV-backend.</string>

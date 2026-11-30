@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Zobrazit naposledy zobrazený seznam</string>
   <string name="pref_show_recents_desc">Zobrazí se pouze na obrazovce nejvyšší úrovně.</string>
   <string name="pref_recents_days">Počet dní v seznamu naposledy prohlížených</string>
+  <string name="pref_share_recents">Zálohovat a sdílet seznam naposledy zobrazených položek</string>
+  <string name="pref_share_recents_desc">Seznam Naposledy zobrazené bude zálohován a sdílen s ostatními instancemi Leanfront na stejném backendu.</string>
   <string name="pref_recents_deleted">Zahrnout smazané nahrávky do seznamu posledních</string>
   <string name="pref_recents_deleted_desc">Nahrávky, které byly označeny jako „Smazané“, ale dosud nebyly fyzicky odstraněny</string>
   <string name="pref_recents_watched">Zahrnout sledované pořady do seznamu posledních</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">Mnoho typů videa včetně formátů, které Android nepodporoval.</string>
   <string name="pref_title_idle_timeout">Časový limit nečinnosti přehrávání v minutách</string>
   <string name="pref_title_framerate_match">Odpovídají původní snímkové frekvenci</string>
-  <string name="pref_letterbox_black">Poštovní schránka černá matná</string>
-  <string name="pref_letterbox_black_desc">Pokud není zaškrtnuto, použijte Grey Matte</string>
   <string name="pref_msg_needs_6_0">Vyžaduje alespoň Android 6.0</string>
   <string name="pref_tweaks_title">Pokročilý</string>
   <string name="pref_tweaks_desc">Před změnou TS Search Packets si prosím přečtěte dokumentaci.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Barva značky. Prázdné pro výchozí nastavení.</string>
   <string name="pref_color_card_sel">Vybraná barva karty. Prázdné pro výchozí nastavení.</string>
   <string name="pref_color_search_bn">Barva tlačítka vyhledávání. Prázdné pro výchozí nastavení.</string>
+  <string name="pref_color_letterbox">Barva letterboxu. Prázdné pro výchozí nastavení.</string>
   <string name="msg_invalid_num">Neplatná hodnota %1$s pro %3$s. Nahrazuje se %2$s.</string>
   <string name="msg_invalid_color">Neplatná hodnota barvy %1$s pro %3$s. Nahrazení výchozího nastavení (%2$s). Podporované formáty jsou: #RRGGBB, #AARRGGBB. Přijímají se také následující jména: red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Chyba: Žádné připojení k MythTV Backend.</string>

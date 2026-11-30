@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Vis liste over nylig sett</string>
   <string name="pref_show_recents_desc">Dette vises kun på toppnivåskjermen.</string>
   <string name="pref_recents_days">Antall dager i listen over nylig sett</string>
+  <string name="pref_share_recents">Sikkerhetskopier og del listen over nylig viste elementer</string>
+  <string name="pref_share_recents_desc">Listen over nylig viste elementer blir sikkerhetskopiert og delt med andre Leanfront-instanser på samme backend.</string>
   <string name="pref_recents_deleted">Inkluder slettede opptak i siste liste</string>
   <string name="pref_recents_deleted_desc">Opptak som er merket som «Slettet», men som ennå ikke er fysisk fjernet</string>
   <string name="pref_recents_watched">Inkluder sett programmer i siste liste</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">Mange typer videoer inkludert formater som ikke er støttet av Android.</string>
   <string name="pref_title_idle_timeout">Tidsavbrudd for inaktiv avspilling i minutter</string>
   <string name="pref_title_framerate_match">Match original bildefrekvens</string>
-  <string name="pref_letterbox_black">Postkasse Svart Matt</string>
-  <string name="pref_letterbox_black_desc">Hvis avmerket, bruk Grey Matte</string>
   <string name="pref_msg_needs_6_0">Krever minst Android 6.0</string>
   <string name="pref_tweaks_title">Avansert</string>
   <string name="pref_tweaks_desc">Les dokumentasjonen før du endrer TS-søkepakker.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Merkefarge. Blank for standard.</string>
   <string name="pref_color_card_sel">Valgt kortfarge. Blank for standard.</string>
   <string name="pref_color_search_bn">Farge på søkeknapp. Blank for standard.</string>
+  <string name="pref_color_letterbox">Farge på letterbox-matte. Tomt for standard.</string>
   <string name="msg_invalid_num">Ugyldig verdi %1$s for %3$s. Erstatter %2$s.</string>
   <string name="msg_invalid_color">Ugyldig fargeverdi %1$s for %3$s. Erstatter standarden (%2$s). Støttede formater er: #RRGGBB, #AARRGGBB. Følgende navn godtas også: red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Feil: Ingen tilkobling til MythTV Backend.</string>

@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Mostra l\'elenco visualizzato di recente</string>
   <string name="pref_show_recents_desc">Questo appare solo nella schermata di livello superiore.</string>
   <string name="pref_recents_days">Numero di giorni nell\'elenco visualizzato di recente</string>
+  <string name="pref_share_recents">Esegui il backup e condividi l\'elenco degli articoli visualizzati di recente</string>
+  <string name="pref_share_recents_desc">L\'elenco dei contenuti visualizzati di recente verrà sottoposto a backup e condiviso con altre istanze di Leanfront sullo stesso back-end.</string>
   <string name="pref_recents_deleted">Includi registrazioni cancellate nell\'elenco recente</string>
   <string name="pref_recents_deleted_desc">Registrazioni contrassegnate come "Eliminate" ma non ancora rimosse fisicamente</string>
   <string name="pref_recents_watched">Includi spettacoli guardati nell\'elenco recente</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">Molti tipi di video tra cui formati non supportati da Android.</string>
   <string name="pref_title_idle_timeout">Timeout di inattività della riproduzione in minuti</string>
   <string name="pref_title_framerate_match">Corrisponde al frame rate originale</string>
-  <string name="pref_letterbox_black">Cassetta delle lettere nera opaca</string>
-  <string name="pref_letterbox_black_desc">Se deselezionato, utilizzare Grigio opaco</string>
   <string name="pref_msg_needs_6_0">Richiede almeno Android 6.0</string>
   <string name="pref_tweaks_title">Avanzate</string>
   <string name="pref_tweaks_desc">Leggere la documentazione prima di modificare i pacchetti di ricerca di TS.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Colore del marchio. Vuoto per impostazione predefinita.</string>
   <string name="pref_color_card_sel">Colore della carta selezionata. Vuoto per impostazione predefinita.</string>
   <string name="pref_color_search_bn">Colore del pulsante di ricerca. Vuoto per impostazione predefinita.</string>
+  <string name="pref_color_letterbox">Colore della cornice Letterbox. Lascia vuoto per impostazione predefinita.</string>
   <string name="msg_invalid_num">Valore non valido %1$s per %3$s. Sostituendo %2$s.</string>
   <string name="msg_invalid_color">Valore colore non valido %1$s per %3$s. Sostituendo il valore predefinito (%2$s). I formati supportati sono: #RRGGBB, #AARRGGBB. Sono accettati anche i seguenti nomi: red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Errore: nessuna connessione al backend di MythTV.</string>

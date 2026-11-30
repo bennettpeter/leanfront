@@ -130,8 +130,6 @@
     <string name="pref_video_ffmpeg_desc">Many types of video including formats not supported by Android.</string>
     <string name="pref_title_idle_timeout">Playback idle timeout in minutes</string>
     <string name="pref_title_framerate_match">Match original frame rate</string>
-    <string name="pref_letterbox_black">Letterbox Black Matte</string>
-    <string name="pref_letterbox_black_desc">If unchecked use Gray Matte</string>
     <string name="pref_msg_needs_6_0">Requires at least Android 6.0</string>
     <string name="pref_tweaks_title">Advanced</string>
     <string name="pref_tweaks_desc">Please read the documentation before changing TS Search Packets.</string>

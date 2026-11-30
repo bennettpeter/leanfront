@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Afficher la liste récemment consultée</string>
   <string name="pref_show_recents_desc">Cela apparaît uniquement sur l’écran de niveau supérieur.</string>
   <string name="pref_recents_days">Nombre de jours dans la liste récemment consultée</string>
+  <string name="pref_share_recents">Sauvegarder et partager la liste des articles récemment consultés</string>
+  <string name="pref_share_recents_desc">La liste des éléments récemment consultés sera sauvegardée et partagée avec d’autres instances Leanfront sur le même backend.</string>
   <string name="pref_recents_deleted">Inclure les enregistrements supprimés dans la liste récente</string>
   <string name="pref_recents_deleted_desc">Enregistrements marqués « Supprimés », mais pas encore physiquement supprimés</string>
   <string name="pref_recents_watched">Inclure les émissions regardées dans la liste récente</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">De nombreux types de vidéos, y compris des formats non pris en charge par Android.</string>
   <string name="pref_title_idle_timeout">Délai d\'inactivité de lecture en minutes</string>
   <string name="pref_title_framerate_match">Faire correspondre la fréquence d\'images d\'origine</string>
-  <string name="pref_letterbox_black">Boîte aux lettres Noir Mat</string>
-  <string name="pref_letterbox_black_desc">Si cette case n\'est pas cochée, utilisez Grey Matte</string>
   <string name="pref_msg_needs_6_0">Nécessite au moins Android 6.0</string>
   <string name="pref_tweaks_title">Avancé</string>
   <string name="pref_tweaks_desc">Veuillez lire la documentation avant de modifier les paquets de recherche TS.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Couleur de la marque. Vide par défaut.</string>
   <string name="pref_color_card_sel">Couleur de la carte sélectionnée. Vide par défaut.</string>
   <string name="pref_color_search_bn">Couleur du bouton de recherche. Vide par défaut.</string>
+  <string name="pref_color_letterbox">Couleur mate de la boîte aux lettres. Vide par défaut.</string>
   <string name="msg_invalid_num">Valeur %1$s non valide pour %3$s. Remplacement de %2$s.</string>
   <string name="msg_invalid_color">Valeur de couleur %1$s non valide pour %3$s. Remplacement de la valeur par défaut (%2$s). Les formats pris en charge sont : #RRGGBB, #AARRGGBB. Les noms suivants sont également acceptés : red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Erreur : aucune connexion au backend MythTV.</string>

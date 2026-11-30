@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Näytä äskettäin katsotut lista</string>
   <string name="pref_show_recents_desc">Tämä näkyy vain ylätason näkymässä.</string>
   <string name="pref_recents_days">Päivien määrä äskettäin katsotussa listassa</string>
+  <string name="pref_share_recents">Varmuuskopioi ja jaa Viimeksi katsotut -luettelo</string>
+  <string name="pref_share_recents_desc">Äskettäin katsotut -luettelosta otetaan varmuuskopio, ja se jaetaan muiden samassa taustajärjestelmässä olevien Leanfront-instanssien kanssa.</string>
   <string name="pref_recents_deleted">Sisällytä poistetut tallenteet viimeisimpien luetteloon</string>
   <string name="pref_recents_deleted_desc">Tallenteet, jotka on merkitty poistettavaksi, mutta joita ei ole vielä poistettu</string>
   <string name="pref_recents_watched">Sisällytä katsotut ohjelmat viimeisimpien luetteloon</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">Monen tyyppisiä videoita, mukaan lukien muodot, joita Android ei tue.</string>
   <string name="pref_title_idle_timeout">Uniajastin minuuteissa</string>
   <string name="pref_title_framerate_match">Vastaa alkuperäistä kuvanopeutta</string>
-  <string name="pref_letterbox_black">Kirjelaatikko musta matta</string>
-  <string name="pref_letterbox_black_desc">Jos ei ole valittuna, käytä Harmaa Mattea</string>
   <string name="pref_msg_needs_6_0">Vaatii vähintään Android 6.0:n</string>
   <string name="pref_tweaks_title">Edistyneet asetukset</string>
   <string name="pref_tweaks_desc">Lue dokumentaatio ennen kuin muutat TS-hakupaketteja.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Merkki Väri. Tyhjä oletuksena.</string>
   <string name="pref_color_card_sel">Valittu kortin väri. Tyhjä oletuksena.</string>
   <string name="pref_color_search_bn">Hakupainikkeen väri. Tyhjä oletuksena.</string>
+  <string name="pref_color_letterbox">Postilaatikon mattaväri. Tyhjä oletusarvoisesti.</string>
   <string name="msg_invalid_num">Virheellinen arvo %1$s kohteelle %3$s. Korvataan %2$s.</string>
   <string name="msg_invalid_color">Virheellinen väriarvo %1$s kohteelle %3$s. Korvaa oletusarvon (%2$s). Tuetut muodot ovat: #RRGGBB, #ARRGGBB. Myös seuraavat nimet hyväksytään: red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Virhe: Ei yhteyttä MythTV-taustajärjestelmään.</string>

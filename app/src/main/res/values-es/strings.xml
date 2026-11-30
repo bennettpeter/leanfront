@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Mostrar lista vista recientemente</string>
   <string name="pref_show_recents_desc">Esto aparece solo en la pantalla del nivel superior.</string>
   <string name="pref_recents_days">Número de días en la lista de visualizados recientemente</string>
+  <string name="pref_share_recents">Hacer una copia de seguridad de la lista «Vistos recientemente» y compartirla</string>
+  <string name="pref_share_recents_desc">Se realizará una copia de seguridad de la lista «Vistos recientemente» y se compartirá con otras instancias de Leanfront en el mismo «backend».</string>
   <string name="pref_recents_deleted">Incluir grabaciones eliminadas en la lista reciente</string>
   <string name="pref_recents_deleted_desc">Grabaciones que se han marcado como "Eliminadas" pero que aún no se han eliminado físicamente</string>
   <string name="pref_recents_watched">Incluir programas vistos en la lista reciente</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">Muchos tipos de videos, incluidos los formatos no compatibles con Android.</string>
   <string name="pref_title_idle_timeout">Tiempo de inactividad de reproducción en minutos</string>
   <string name="pref_title_framerate_match">Igualar la velocidad de fotogramas original</string>
-  <string name="pref_letterbox_black">Buzón Negro Mate</string>
-  <string name="pref_letterbox_black_desc">Si no está marcado, use Gris Mate</string>
   <string name="pref_msg_needs_6_0">Requiere al menos Android 6.0</string>
   <string name="pref_tweaks_title">Avanzado</string>
   <string name="pref_tweaks_desc">Lea la documentación antes de cambiar los paquetes de búsqueda de TS.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Color de la marca. En blanco por defecto.</string>
   <string name="pref_color_card_sel">Color de tarjeta seleccionado. En blanco por defecto.</string>
   <string name="pref_color_search_bn">Color del botón de búsqueda. En blanco por defecto.</string>
+  <string name="pref_color_letterbox">Color del borde de la pantalla. En blanco para usar el predeterminado.</string>
   <string name="msg_invalid_num">Valor no válido %1$s para %3$s. Sustituyendo %2$s.</string>
   <string name="msg_invalid_color">Valor de color no válido %1$s para %3$s. Sustituyendo el valor predeterminado (%2$s). Los formatos admitidos son: #RRGGBB, #AARRGGBB. También se aceptan los siguientes nombres: red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Error: No hay conexión con el backend de MythTV.</string>

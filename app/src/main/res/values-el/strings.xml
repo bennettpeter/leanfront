@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Εμφάνιση λίστας που προβλήθηκαν πρόσφατα</string>
   <string name="pref_show_recents_desc">Αυτό εμφανίζεται μόνο στην οθόνη ανώτατου επιπέδου.</string>
   <string name="pref_recents_days">Αριθμός ημερών στη λίστα που προβλήθηκαν πρόσφατα</string>
+  <string name="pref_share_recents">Δημιουργία αντιγράφου ασφαλείας και κοινοποίηση της λίστας «Πρόσφατα προβεβλημένα»</string>
+  <string name="pref_share_recents_desc">Θα δημιουργηθεί αντίγραφο ασφαλείας της λίστας «Πρόσφατα προβεβλημένα» και θα κοινοποιηθεί σε άλλες περιπτώσεις leanfront στο ίδιο backend.</string>
   <string name="pref_recents_deleted">Συμπεριλάβετε τις διαγραμμένες εγγραφές στην πρόσφατη λίστα</string>
   <string name="pref_recents_deleted_desc">Ηχογραφήσεις που έχουν επισημανθεί ως "Διαγραμμένα" αλλά δεν έχουν αφαιρεθεί ακόμα φυσικά</string>
   <string name="pref_recents_watched">Συμπεριλάβετε τις προβολές στην πρόσφατη λίστα</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">Πολλοί τύποι βίντεο που περιλαμβάνουν μορφές που δεν υποστηρίζονται από το Android.</string>
   <string name="pref_title_idle_timeout">Λήξη αδράνειας αναπαραγωγής σε λεπτά</string>
   <string name="pref_title_framerate_match">Αντιστοιχίστε τον αρχικό ρυθμό καρέ</string>
-  <string name="pref_letterbox_black">Γραμματοκιβώτιο Μαύρο Ματ</string>
-  <string name="pref_letterbox_black_desc">Εάν δεν είναι επιλεγμένο, χρησιμοποιήστε Grey Matte</string>
   <string name="pref_msg_needs_6_0">Απαιτεί τουλάχιστον Android 6.0</string>
   <string name="pref_tweaks_title">Προχωρημένος</string>
   <string name="pref_tweaks_desc">Διαβάστε την τεκμηρίωση πριν αλλάξετε τα πακέτα αναζήτησης TS.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Χρώμα μάρκας. Κενό για προεπιλογή.</string>
   <string name="pref_color_card_sel">Επιλεγμένο χρώμα κάρτας. Κενό για προεπιλογή.</string>
   <string name="pref_color_search_bn">Χρώμα κουμπιού αναζήτησης. Κενό για προεπιλογή.</string>
+  <string name="pref_color_letterbox">Χρώμα ματ λωρίδας. Κενό για προεπιλογή.</string>
   <string name="msg_invalid_num">Μη έγκυρη τιμή %1$s για %3$s. Αντικατάσταση %2$s.</string>
   <string name="msg_invalid_color">Μη έγκυρη τιμή χρώματος %1$s για %3$s. Αντικατάσταση της προεπιλογής (%2$s). Οι υποστηριζόμενες μορφές είναι: #RRGGBB, #AARRGGBB. Γίνονται επίσης δεκτά τα ακόλουθα ονόματα: red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Σφάλμα: Δεν υπάρχει σύνδεση στο MythTV Backend.</string>

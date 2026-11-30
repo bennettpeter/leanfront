@@ -69,6 +69,8 @@
   <string name="pref_show_recents">Pokaż listę ostatnio oglądanych</string>
   <string name="pref_show_recents_desc">Pojawia się tylko na ekranie najwyższego poziomu.</string>
   <string name="pref_recents_days">Liczba dni na liście ostatnio oglądanych</string>
+  <string name="pref_share_recents">Tworzenie kopii zapasowej i udostępnianie listy „Ostatnio oglądane”</string>
+  <string name="pref_share_recents_desc">Lista „Ostatnio oglądane” zostanie utworzona w kopii zapasowej i udostępniona innym instancjom Leanfront na tym samym zapleczu.</string>
   <string name="pref_recents_deleted">Uwzględnij usunięte nagrania na liście ostatnich</string>
   <string name="pref_recents_deleted_desc">Nagrania, które zostały oznaczone jako „Usunięte”, ale nie zostały jeszcze fizycznie usunięte</string>
   <string name="pref_recents_watched">Uwzględnij obejrzane programy na liście ostatnich</string>
@@ -95,8 +97,6 @@
   <string name="pref_video_ffmpeg_desc">Wiele rodzajów wideo, w tym formaty nie obsługiwane przez Androida.</string>
   <string name="pref_title_idle_timeout">Limit czasu bezczynności odtwarzania w minutach</string>
   <string name="pref_title_framerate_match">Dopasuj oryginalną liczbę klatek na sekundę</string>
-  <string name="pref_letterbox_black">Skrzynka na listy w kolorze czarnym matowym</string>
-  <string name="pref_letterbox_black_desc">Jeżeli nie jest zaznaczone, użyj Grey Matte</string>
   <string name="pref_msg_needs_6_0">Wymaga co najmniej Androida 6.0</string>
   <string name="pref_tweaks_title">Zaawansowany</string>
   <string name="pref_tweaks_desc">Przed zmianą pakietów wyszukiwania TS przeczytaj dokumentację.</string>
@@ -148,6 +148,7 @@
   <string name="pref_color_card_dflt">Kolor marki. Puste dla wartości domyślnych.</string>
   <string name="pref_color_card_sel">Wybrany kolor karty. Puste dla wartości domyślnych.</string>
   <string name="pref_color_search_bn">Kolor przycisku wyszukiwania. Puste dla wartości domyślnych.</string>
+  <string name="pref_color_letterbox">Kolor matowy listwy. Puste pole oznacza wartość domyślną.</string>
   <string name="msg_invalid_num">Nieprawidłowa wartość %1$s dla %3$s. Zastępowanie %2$s.</string>
   <string name="msg_invalid_color">Nieprawidłowa wartość koloru %1$s dla %3$s. Zastępowanie wartości domyślnej (%2$s). Obsługiwane formaty to: #RRGGBB, #AARRGGBB. Akceptowane są także nazwy: red, blue, green, black, white, gray, cyan, magenta, yellow, lightgray, darkgray, grey, lightgrey, darkgrey, aqua, fuchsia, lime, maroon, navy, olive, purple, silver, teal.</string>
   <string name="msg_no_connection">Błąd: brak połączenia z backendem MythTV.</string>
