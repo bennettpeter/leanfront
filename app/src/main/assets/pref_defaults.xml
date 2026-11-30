@@ -8,8 +8,11 @@
     <string name="pref_bookmark">mythtv</string>
     <string name="pref_skip_fwd">60</string>
     <string name="pref_skip_back">20</string>
+    <!-- Values airdate or rectime-->
     <string name="pref_seq">rectime</string>
     <string name="pref_seq_ascdesc">asc</string>
+    <string name="pref_seq_multi">rectime</string>
+    <string name="pref_seq_multi_ascdesc">asc</string>
     <string name="pref_audio">auto</string>
     <string name="pref_video">auto</string>
     <string name="pref_jump">5</string>

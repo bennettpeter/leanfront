@@ -72,7 +72,6 @@ import androidx.annotation.NonNull;
 
 import org.mythtv.leanfront.MyApplication;
 import org.mythtv.leanfront.R;
-import org.mythtv.leanfront.data.VideoContract;
 import org.mythtv.leanfront.data.VideoDbHelper;
 import org.mythtv.leanfront.model.ListItem;
 import org.mythtv.leanfront.model.MyHeaderItem;
@@ -341,8 +340,9 @@ public class AsyncMainLoader implements Runnable {
         Context context = MyApplication.getAppContext();
         VideoCursorMapper mapper = new VideoCursorMapper();
         filterList = new ArrayList<>();
-        String seq = Settings.getString("pref_seq");
+        String seqMulti = Settings.getString("pref_seq_multi");
         String ascdesc = Settings.getString("pref_seq_ascdesc");
+        String multiAscdesc = Settings.getString("pref_seq_multi_ascdesc");
         boolean showRecents = "true".equals(Settings.getString("pref_show_recents"));
         boolean recentsTrim = "true".equals(Settings.getString("pref_recents_trim"));
         boolean showRecentDeleted = "true".equals(Settings.getString("pref_recents_deleted"));
@@ -375,7 +375,7 @@ public class AsyncMainLoader implements Runnable {
         SimpleDateFormat dbTimeFormat = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'");
         int sortkey;
         SimpleDateFormat sortKeyFormat;
-        if ("airdate".equals(seq)) {
+        if ("airdate".equals(seqMulti)) {
             sortkey = airdateIndex;
             sortKeyFormat = dbDateFormat;
         } else {
@@ -641,7 +641,7 @@ public class AsyncMainLoader implements Runnable {
                             position = (int) (date.getTime() / 60000L);
                         // Add 70 years in case it is before 1970
                         position += 36817200;
-                        if ("desc".equals(ascdesc))
+                        if ("desc".equals(multiAscdesc))
                             position = Integer.MAX_VALUE - position;
                     } catch (ParseException | NullPointerException e) {
                         Log.e(TAG, CLASS + " Exception ", e);

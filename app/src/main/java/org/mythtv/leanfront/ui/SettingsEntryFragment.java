@@ -68,8 +68,8 @@ public class SettingsEntryFragment extends GuidedStepSupportFragment {
     private static final int ID_SKIP_BACK = 9;
     private static final int ID_JUMP = 10;
     public static final int ID_PROG_LIST_OPTIONS = 11;
-    private static final int ID_SORT_ORIG_AIRDATE = 12;
-    private static final int ID_DESCENDING = 13;
+    private static final int ID_SEQ_ORIG_AIRDATE = 12;
+    private static final int ID_SEQ_DESCENDING = 13;
     private static final int ID_BACKEND_MAC = 14;
     public static final int ID_BACKEND = 15;
     private static final int ID_AUDIO = 16;
@@ -141,6 +141,8 @@ public class SettingsEntryFragment extends GuidedStepSupportFragment {
     private static final int ID_COLOR_SEARCH_BN = 85;
     private static final int ID_SHARE_RECENTS = 86;
     private static final int ID_COLOR_LETTERBOX = 87;
+    private static final int ID_SEQ_MULTI_ORIG_AIRDATE = 88;
+    private static final int ID_SEQ_MULTI_DESCENDING = 89;
 
     private static final String KEY_EXPAND = "EXPAND";
 
@@ -498,7 +500,7 @@ public class SettingsEntryFragment extends GuidedStepSupportFragment {
         subActions = new ArrayList<>();
         str = Settings.getString("pref_seq");
         subActions.add(new GuidedAction.Builder(getActivity())
-                .id(ID_SORT_ORIG_AIRDATE)
+                .id(ID_SEQ_ORIG_AIRDATE)
                 .title(R.string.pref_seq_orig_airdate)
                 .checked("airdate".equals(str))
                 .description(R.string.pref_seq_orig_airdate_desc)
@@ -506,8 +508,25 @@ public class SettingsEntryFragment extends GuidedStepSupportFragment {
                 .build());
         str = Settings.getString("pref_seq_ascdesc");
         subActions.add(new GuidedAction.Builder(getActivity())
-                .id(ID_DESCENDING)
+                .id(ID_SEQ_DESCENDING)
                 .title(R.string.pref_seq_descending)
+                .checked("desc".equals(str))
+                .description(R.string.pref_seq_descending_desc)
+                .checkSetId(GuidedAction.CHECKBOX_CHECK_SET_ID)
+                .build());
+        str = Settings.getString("pref_seq_multi");
+        subActions.add(new GuidedAction.Builder(getActivity())
+                .id(ID_SEQ_MULTI_ORIG_AIRDATE)
+                .title(R.string.pref_seq_multi_orig_airdate)
+                .checked("airdate".equals(str))
+                .description(R.string.pref_seq_multi_orig_airdate_desc)
+                .multilineDescription(true)
+                .checkSetId(GuidedAction.CHECKBOX_CHECK_SET_ID)
+                .build());
+        str = Settings.getString("pref_seq_multi_ascdesc");
+        subActions.add(new GuidedAction.Builder(getActivity())
+                .id(ID_SEQ_MULTI_DESCENDING)
+                .title(R.string.pref_seq_multi_descending)
                 .checked("desc".equals(str))
                 .description(R.string.pref_seq_descending_desc)
                 .checkSetId(GuidedAction.CHECKBOX_CHECK_SET_ID)
@@ -1260,17 +1279,29 @@ public class SettingsEntryFragment extends GuidedStepSupportFragment {
                 if (action.isChecked())
                     Settings.putString(editor, "pref_rewff", group,"skipcom");
                 break;
-            case ID_SORT_ORIG_AIRDATE:
+            case ID_SEQ_ORIG_AIRDATE:
                 if (action.isChecked())
                     Settings.putString(editor, "pref_seq", "airdate");
                 else
                     Settings.putString(editor, "pref_seq", "rectime");
                 break;
-            case ID_DESCENDING:
+            case ID_SEQ_DESCENDING:
                 if (action.isChecked())
                     Settings.putString(editor, "pref_seq_ascdesc", "desc");
                 else
                     Settings.putString(editor, "pref_seq_ascdesc", "asc");
+                break;
+            case ID_SEQ_MULTI_ORIG_AIRDATE:
+                if (action.isChecked())
+                    Settings.putString(editor, "pref_seq_multi", "airdate");
+                else
+                    Settings.putString(editor, "pref_seq_multi", "rectime");
+                break;
+            case ID_SEQ_MULTI_DESCENDING:
+                if (action.isChecked())
+                    Settings.putString(editor, "pref_seq_multi_ascdesc", "desc");
+                else
+                    Settings.putString(editor, "pref_seq_multi_ascdesc", "asc");
                 break;
             case ID_MERGE_VIDEOS:
                 if (action.isChecked())

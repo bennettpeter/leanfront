@@ -91,10 +91,12 @@
     <string name="pref_error_toast">Show playback error toast</string>
     <string name="pref_error_toast_desc">Message when there is a temporary playback error.</string>
     <string name="pref_title_lists">Program List Options</string>
-    <string name="pref_seq_orig_airdate">Sort By Original Air Date</string>
+    <string name="pref_seq_orig_airdate">Sort Episodes By Original Air Date</string>
     <string name="pref_seq_orig_airdate_desc">When Unchecked Sort By Recorded Date</string>
-    <string name="pref_seq_rec_time">Date/Time Recorded</string>
-    <string name="pref_seq_descending">Sort Descending</string>
+    <string name="pref_seq_multi_orig_airdate">Sort Multi-titles By Original Air Date</string>
+    <string name="pref_seq_multi_orig_airdate_desc">Multi-titles refer to the row at the top of each group that contains all programs in the group. When Unchecked Sort By Recorded Date</string>
+    <string name="pref_seq_descending">Sort Episodes Descending</string>
+    <string name="pref_seq_multi_descending">Sort Multi-titles Descending</string>
     <string name="pref_seq_descending_desc">When Unchecked Sort Ascending.</string>
     <string name="pref_hide_watched">Hide Watched Shows</string>
     <string name="pref_hide_watched_desc">Hide Watched Shows in Main Recordings and Videos Lists</string>
