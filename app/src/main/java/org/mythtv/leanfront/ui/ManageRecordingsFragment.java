@@ -92,7 +92,7 @@ public class ManageRecordingsFragment extends BrowseSupportFragment {
         if (isGuide)
             setHeadersState(HEADERS_HIDDEN);
         if (!isGuide) {
-            MyHeaderItem headerItem4 = new MyHeaderItem(HEADER_ID_NEWTITLES, "New Titles");
+            MyHeaderItem headerItem4 = new MyHeaderItem(HEADER_ID_NEWTITLES, getString(R.string.new_title_search));
             PageRow pageRow4 = new PageRow(headerItem4);
             mRowsAdapter.add(pageRow4);
         }
