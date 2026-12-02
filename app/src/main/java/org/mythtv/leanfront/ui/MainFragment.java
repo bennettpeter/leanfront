@@ -94,6 +94,7 @@ import com.bumptech.glide.request.RequestOptions;
 import com.bumptech.glide.request.target.CustomTarget;
 import com.bumptech.glide.request.transition.Transition;
 
+import org.mythtv.leanfront.BuildConfig;
 import org.mythtv.leanfront.MyApplication;
 import org.mythtv.leanfront.R;
 import org.mythtv.leanfront.data.AsyncBackendCall;
@@ -414,14 +415,18 @@ public class MainFragment extends BrowseSupportFragment
 
 //      Example
 //        {
-//          "messages": [
+//            "messages": [
 //            {
-//                "seq": 20261113001,
-//                    "msg": "Welcome to leanfront 1648"
+//                "seq": 3,
+//                    "tvstrt": 1692,
+//                    "tvend": 9999,
+//                    "mobstrt": 1655,
+//                    "mobend": 1700,
+//                    "msg": "Welcome to leanfront"
 //            },
 //            {
-//                "seq": 20261113002,
-//                    "msg": "Second msg 1648"
+//                "seq": 4,
+//                    "msg": "You are running a dirty version"
 //            }
 //          ]
 //        }
@@ -445,6 +450,8 @@ public class MainFragment extends BrowseSupportFragment
                                 reader.beginObject();
                                 int seq = 0;
                                 String text = "";
+                                int startVer = 0;
+                                int endVer = Integer.MAX_VALUE;
                                 entry:
                                 for (; ; ) {
                                     switch (reader.peek()) {
@@ -454,6 +461,12 @@ public class MainFragment extends BrowseSupportFragment
                                                 case "seq":
                                                     seq = reader.nextInt();
                                                     break;
+                                                case "tvstrt":
+                                                    startVer = reader.nextInt();
+                                                    break;
+                                                case "tvend":
+                                                    endVer = reader.nextInt();
+                                                    break;
                                                 case "msg":
                                                     text = reader.nextString();
                                                     break;
@@ -462,10 +475,12 @@ public class MainFragment extends BrowseSupportFragment
                                             }
                                             break;
                                         case END_OBJECT:
-                                            if (seq > msgVersion) {
+                                            if (seq > msgVersion
+                                              && startVer > 0
+                                              && BuildConfig.VERSION_CODE >= startVer
+                                              && BuildConfig.VERSION_CODE <= endVer) {
                                                 if (seq > maxSeq)
                                                     maxSeq = seq;
-//                                                maxSeq.add(seq);
                                                 msgText.add(text);
                                             }
                                             reader.endObject();
