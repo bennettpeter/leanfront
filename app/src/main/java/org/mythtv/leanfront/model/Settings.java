@@ -27,6 +27,7 @@ import androidx.annotation.Nullable;
 import androidx.preference.PreferenceManager;
 
 import org.mythtv.leanfront.MyApplication;
+import org.mythtv.leanfront.ui.MainActivity;
 
 import java.util.Objects;
 
@@ -53,7 +54,9 @@ public class Settings {
             key = key.substring(5);
         SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences
                 (context);
-        SharedPreferences prefDefaults = context.getSharedPreferences("pref_defaults",0);
+        SharedPreferences prefDefaults = null;
+        if (MainActivity.prefsReady)
+            prefDefaults = context.getSharedPreferences("pref_defaults",0);
         SharedPreferences prefOverrides = context.getSharedPreferences("pref_overrides",0);
 
         if (prefs != null) {
@@ -66,7 +69,7 @@ public class Settings {
             actualKey =  "pref" + "_" + key;
             if (result == null || result.isEmpty())
                 result = prefOverrides.getString(actualKey,null);
-            if (result == null || result.isEmpty())
+            if (prefDefaults != null && (result == null || result.isEmpty()))
                 result = prefDefaults.getString(actualKey,null);
             if (result == null)
                 result = "";

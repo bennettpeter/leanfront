@@ -103,6 +103,7 @@ public class MainActivity extends LeanbackActivity {
     private final HashSet<String> recentlySynced = new HashSet<>();
     private ScheduledFuture<?> resetFuture;
     public static MainActivity mainInstance;
+    public static boolean prefsReady;
 
 
     @Override
@@ -122,6 +123,7 @@ public class MainActivity extends LeanbackActivity {
         if (isTaskRoot()) {
             mainInstance = this;
             deployAssetFile();
+            prefsReady = true;
             fetchConfig();
             if ("true".equals(Settings.getString("pref_share_recents")))
                 fbSignUp();
