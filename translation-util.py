@@ -18,13 +18,12 @@
 # Then before running ./translation-util.py, run this:
 # export PYTHONPATH=/home/peter/python/lib/python3.12/site-packages
 
-import os, sys, re
-import json
+import os, sys
+from time import sleep
 import xml.etree.ElementTree as ET
 # TODO - replace optparse with argparse
 from optparse import OptionParser
 from deep_translator import MyMemoryTranslator
-from httpx import Timeout
 
 DEFAULT_LANG = ('default', 'values', 'Default')
 
@@ -81,8 +80,16 @@ def translate(src_text, lang):
         return src_text
 
     result = MyMemoryTranslator(source='en-US', target=lang).translate(src_text)
-    return result
 
+    # Google limits translations so sleep a bit here
+    sleep(2.0)
+    translate.count += 1
+    if translate.count % 100 == 0:
+        print("Sleeping for 60 seconds to avoid Google translate rate limit")
+        sleep(60.0)
+
+    return result
+translate.count = 0
 
 #   load the default strings into a dict
 def loadDefault():
