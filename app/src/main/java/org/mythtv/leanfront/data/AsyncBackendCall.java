@@ -1496,6 +1496,10 @@ public class AsyncBackendCall implements Runnable {
                     break;
 
                 case Video.ACTION_GET_STREAM_INFO:
+                    if (mVideo == null || mVideo.filename == null || mVideo.filename.isEmpty()) {
+                        Log.w(TAG, CLASS + " Skipping stream info: recording filename unavailable");
+                        break;
+                    }
                     try {
                         urlString = XmlNode.mythApiUrl(mVideo.hostname,
                                 "/Video/GetStreamInfo?StorageGroup="
