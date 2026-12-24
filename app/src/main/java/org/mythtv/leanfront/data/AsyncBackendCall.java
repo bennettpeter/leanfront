@@ -607,6 +607,9 @@ public class AsyncBackendCall implements Runnable {
                         VideoDbHelper.releaseDatabase();
                         if ("true".equals(Settings.getString("pref_share_recents")))
                             MainActivity.mainInstance.fbUpdateFromDB(mVideo.videoUrlPath);
+                        if (context != null)
+                            // This is needed to clear the progress bar when operating on a row level
+                            MainFragment.startFetch(mVideo.rectype, mVideo.recordedid, null, false);
                     } catch (IOException | XmlPullParserException e) {
                         Log.e(TAG, CLASS + " Exception ", e);
                     }
