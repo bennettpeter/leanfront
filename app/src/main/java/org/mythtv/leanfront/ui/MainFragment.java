@@ -196,6 +196,7 @@ public class MainFragment extends BrowseSupportFragment
     volatile boolean isLoaderRunning;
     private ArrayList<String> mRecGroupList;
     private String mNewValueText;
+    public static boolean refreshDisplay = true;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -307,7 +308,13 @@ public class MainFragment extends BrowseSupportFragment
     // Replacement for StartLoader. This needs to be called after any database update.
     // Must be called on UI Thread
     public void fetchComplete(boolean isProgressBar) {
-        startAsyncLoader(isProgressBar);
+        if (refreshDisplay)
+            startAsyncLoader(isProgressBar);
+        else {
+            if (isProgressBar)
+                setProgressBar(false);
+            refreshDisplay = true;
+        }
     }
 
     public void startAsyncLoader(boolean isProgressBar) {
@@ -841,7 +848,7 @@ public class MainFragment extends BrowseSupportFragment
         mCategoryRowAdapter.notifyArrayItemRangeChanged(0, mCategoryRowAdapter.size());
 
         SelectionSetter setter = new SelectionSetter(selection[0], selection[1]);
-        handler.postDelayed(setter, 400);
+        setter.run();
     }
 
     public int getType() {

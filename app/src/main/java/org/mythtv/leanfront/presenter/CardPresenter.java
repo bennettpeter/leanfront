@@ -116,8 +116,10 @@ public class CardPresenter extends Presenter {
                 // If we are in playback use a menu thah dow not include
                 // play options.
                 videoAction.onActionClicked(new Action(Video.ACTION_OTHER));
-            else
+            else {
+                MainFragment.refreshDisplay = false;
                 videoAction.onActionClicked(new Action(Video.ACTION_REFRESH_FULL));
+            }
         }
     }
 
