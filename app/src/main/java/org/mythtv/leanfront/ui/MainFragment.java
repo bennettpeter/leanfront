@@ -763,11 +763,15 @@ public class MainFragment extends BrowseSupportFragment
         if (loader.isProgressBar)
             setProgressBar(false);
         if (list == null)
-            list = new ArrayList<>();
+            return;
 
         int [] selection = getSelection();
         // Fill in disk usage
         setUsage(true);
+
+        // Clear out rows
+        mCategoryRowAdapter.removeItems(0, mCategoryRowAdapter.size());
+
         // Every time we have to re-get the category loader, we must re-create the sidebar.
         ListRow row;
         int rownum;
@@ -777,26 +781,14 @@ public class MainFragment extends BrowseSupportFragment
             if (mRowName != null && mRowName.equals(header.getName()))
                 selection[0] = rownum;
             ArrayObjectAdapter rowObjectAdapter;
-            if (mCategoryRowAdapter.size() > rownum) {
-                row = (ListRow) mCategoryRowAdapter.get(rownum);
-                assert row != null;
-                rowObjectAdapter = (ArrayObjectAdapter)row.getAdapter();
-                row.setHeaderItem(header);
-            }
-            else {
-                rowObjectAdapter = new ArrayObjectAdapter(new CardPresenter(this));
-                row = new ListRow(header, rowObjectAdapter);
-                mCategoryRowAdapter.add(row);
-            }
+            rowObjectAdapter = new ArrayObjectAdapter(new CardPresenter(this));
+            row = new ListRow(header, rowObjectAdapter);
+            mCategoryRowAdapter.add(row);
             rowList.remove(0);
             if (!rowList.isEmpty())
                 rowObjectAdapter.setItems(rowList, null);
         }
         mRowName = null;
-
-        // Remove any remaining rows
-        if (mCategoryRowAdapter.size() > rownum)
-            mCategoryRowAdapter.removeItems(rownum, mCategoryRowAdapter.size()-rownum);
 
         // Create a row for tools.
         MyHeaderItem gridHeader = new MyHeaderItem(getString(R.string.row_header_tools),

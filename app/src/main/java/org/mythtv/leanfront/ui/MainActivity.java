@@ -459,8 +459,11 @@ public class MainActivity extends LeanbackActivity {
         long expiration = System.currentTimeMillis() - 60L * 24 * 60 * 60 * 1000;
         while (cursorHasData && !csr.isAfterLast()) {
             url = csr.getString(0);
-            if (!recentlySynced.contains(url)) {
-                long lastUsed = csr.getLong(1);
+            boolean showRecent = (csr.getInt(2) != 0) ;
+            long lastUsed = csr.getLong(1);
+            // do not update too frequently but always update if disabling show recent
+            if (!recentlySynced.contains(url) || !showRecent) {
+                // Do not update if the record is expired, has not been played in 60 days
                 if (lastUsed < expiration) {
                     csr.moveToNext();
                     continue;
@@ -478,12 +481,12 @@ public class MainActivity extends LeanbackActivity {
                         .child(uid)
                         .child(urlKey)                     // url is a key
                         .child("last_used")       // key
-                        .setValue(lastUsed);       // last used value
+                        .setValue(lastUsed);
                 fbDatabase.child("videostatus")
                         .child(uid)
                         .child(urlKey)                      // url is a key
                         .child("show_recent")      // key
-                        .setValue(csr.getInt(2) != 0);    // show recent value (boolean)
+                        .setValue(showRecent);
                 recentlySynced.add(url);
             }
             csr.moveToNext();
