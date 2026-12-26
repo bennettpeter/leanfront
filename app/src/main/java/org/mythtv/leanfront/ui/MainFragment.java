@@ -773,11 +773,17 @@ public class MainFragment extends BrowseSupportFragment
             return;
 
         int [] selection = getSelection();
+        if (mRowName == null) {
+            if (selection[0] >= 0 && selection[0] < mCategoryRowAdapter.size()) {
+                ListRow oldSelRow = (ListRow) mCategoryRowAdapter.get(selection[0]);
+                mRowName = oldSelRow.getHeaderItem().getName();
+            }
+        }
         // Fill in disk usage
         setUsage(true);
 
         // Clear out rows
-        mCategoryRowAdapter.removeItems(0, mCategoryRowAdapter.size());
+        mCategoryRowAdapter.clear();
 
         // Every time we have to re-get the category loader, we must re-create the sidebar.
         ListRow row;
@@ -848,7 +854,7 @@ public class MainFragment extends BrowseSupportFragment
         mCategoryRowAdapter.notifyArrayItemRangeChanged(0, mCategoryRowAdapter.size());
 
         SelectionSetter setter = new SelectionSetter(selection[0], selection[1]);
-        setter.run();
+        handler.postDelayed(setter, 50);
     }
 
     public int getType() {

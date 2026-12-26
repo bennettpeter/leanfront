@@ -65,6 +65,8 @@ import android.content.Context;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
 import android.util.Log;
 import android.util.SparseArray;
 
@@ -111,6 +113,7 @@ public class AsyncMainLoader implements Runnable {
     public static ReentrantLock lock = new ReentrantLock();
     private int filterType;
     private String filterColumn;
+    private final Handler handler = new Handler(Looper.getMainLooper());
 
     public AsyncMainLoader(@NonNull Activity activity, boolean isProgressBar) {
         this.isProgressBar = isProgressBar;
@@ -131,11 +134,11 @@ public class AsyncMainLoader implements Runnable {
                 Log.e(TAG, CLASS + " AsyncMainLoader.run exception", e);
             } finally {
                 lock.unlock();
-                activity.runOnUiThread(() -> mainFragment.onAsyncLoadFinished(this, filterList));
+                handler.postDelayed(() -> mainFragment.onAsyncLoadFinished(this, filterList),100);
             }
         }
         else
-            activity.runOnUiThread(() -> mainFragment.onAsyncLoadFinished(this, filterList));
+            handler.postDelayed(() -> mainFragment.onAsyncLoadFinished(this, filterList),100);
     }
 
     protected void runTasks() {
