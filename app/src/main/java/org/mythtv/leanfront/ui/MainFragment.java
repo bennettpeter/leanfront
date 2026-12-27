@@ -851,8 +851,6 @@ public class MainFragment extends BrowseSupportFragment
         video.type = TYPE_MANAGE;
         toolsRowAdapter.add(video);
 
-        mCategoryRowAdapter.notifyArrayItemRangeChanged(0, mCategoryRowAdapter.size());
-
         SelectionSetter setter = new SelectionSetter(selection[0], selection[1]);
         handler.postDelayed(setter, 50);
     }

@@ -432,6 +432,7 @@ public class VideoAction implements OnActionClickedListener, AsyncBackendCall.On
                                 final OnActionClickedListener mParent = parent;
 
                                 public void onClick(DialogInterface dialog, int which) {
+                                    MainFragment.refreshDisplay = true;
                                     // The 'which' argument contains the index position
                                     // of the selected item
                                     if (which < mActions.size()) {

@@ -583,9 +583,11 @@ public class AsyncBackendCall implements Runnable {
 
                         // Create a new map of values, where column names are the keys
                         ContentValues values = new ContentValues();
-                        values.put(VideoContract.StatusEntry.COLUMN_LAST_USED, System.currentTimeMillis());
+                        if (mLastPlay != 0 || mPosLastPlay != 0) {
+                            values.put(VideoContract.StatusEntry.COLUMN_LAST_USED, System.currentTimeMillis());
+                            values.put(VideoContract.StatusEntry.COLUMN_SHOW_RECENT, 1);
+                        }
                         values.put(VideoContract.StatusEntry.COLUMN_BOOKMARK, localBkmark);
-                        values.put(VideoContract.StatusEntry.COLUMN_SHOW_RECENT, 1);
 
                         // First try an update
                         String selection = VideoContract.StatusEntry.COLUMN_VIDEO_URL_PATH + " = ?";
@@ -597,15 +599,16 @@ public class AsyncBackendCall implements Runnable {
                                 selection,
                                 selectionArgs);
 
-                        if (sqlCount == 0) {
+                        if (sqlCount == 0 && (mLastPlay != 0 || mPosLastPlay != 0)) {
                             // Try an insert instead
                             values.put(VideoContract.StatusEntry.COLUMN_VIDEO_URL_PATH, mVideo.videoUrlPath);
                             // Insert the new row, returning the primary key value of the new row
                             db.insert(VideoContract.StatusEntry.TABLE_NAME,
                                     null, values);
+                            sqlCount = 1;
                         }
                         VideoDbHelper.releaseDatabase();
-                        if ("true".equals(Settings.getString("pref_share_recents")))
+                        if (sqlCount > 0 && "true".equals(Settings.getString("pref_share_recents")))
                             MainActivity.mainInstance.fbUpdateFromDB(mVideo.videoUrlPath);
                         if (context != null)
                             // This is needed to clear the progress bar when operating on a row level
