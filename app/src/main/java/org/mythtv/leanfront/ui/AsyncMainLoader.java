@@ -579,7 +579,17 @@ public class AsyncMainLoader implements Runnable {
                     filterList.remove(filterList.size() - 1);
                 }
                 rowList = new ArrayList<>();
-                header = new MyHeaderItem(filter,
+                String headerTitle;
+                if (mType  == TYPE_RECENTS && rectype == RECTYPE_VIDEO &&  filename != null ) {
+                    int lastSlash = filename.lastIndexOf('/');
+                    if (lastSlash > 0)
+                        headerTitle = filename.substring(0,lastSlash);
+                    else
+                        headerTitle = filter;
+                }
+                else
+                    headerTitle = filter;
+                header = new MyHeaderItem(headerTitle,
                         rowType, mBaseName);
                 rowList.add(header);
                 filterList.add(rowList);
