@@ -440,8 +440,7 @@ public class AsyncBackendCall implements Runnable {
 
                             if (context != null && !Objects.equals(mVideo.endtime, newEndtime)) {
                                 mVideo.endtime = newEndtime;
-                                MainFragment.startFetch(VideoContract.VideoEntry.RECTYPE_RECORDING,
-                                        mVideo.recordedid, null, false);
+                                startFetch(videoIndex);
                             }
                         }
                         else {
@@ -455,10 +454,8 @@ public class AsyncBackendCall implements Runnable {
                             else
                                 watched = "0";
                             mVideo.progflags = watched;
-                            if (context != null) {
-                                MainFragment.startFetch(VideoContract.VideoEntry.RECTYPE_VIDEO,
-                                        mVideo.recordedid, null, false);
-                            }
+                            if (context != null)
+                                startFetch(videoIndex);
                         }
                     } catch(IOException | XmlPullParserException e){
                         mBookmark = 0;
@@ -480,8 +477,7 @@ public class AsyncBackendCall implements Runnable {
                                         + "&AllowRerecord=" + allowRerecord);
                         xmlResult = XmlNode.fetch(urlString, "POST");
                         if (context != null)
-                            MainFragment.startFetch(VideoContract.VideoEntry.RECTYPE_RECORDING,
-                                    mVideo.recordedid, null, false);
+                            startFetch(videoIndex);
                     } catch (IOException | XmlPullParserException e) {
                         Log.e(TAG, CLASS + " Exception ", e);
                     }
@@ -525,8 +521,7 @@ public class AsyncBackendCall implements Runnable {
                                         + mVideo.recordedid);
                         xmlResult = XmlNode.fetch(urlString, "POST");
                         if (context != null)
-                            MainFragment.startFetch(VideoContract.VideoEntry.RECTYPE_RECORDING,
-                                    mVideo.recordedid, null, false);
+                            startFetch(videoIndex);
                     } catch (IOException | XmlPullParserException e) {
                         Log.e(TAG, CLASS + " Exception ", e);
                     }
@@ -612,7 +607,7 @@ public class AsyncBackendCall implements Runnable {
                             MainActivity.mainInstance.fbUpdateFromDB(mVideo.videoUrlPath);
                         if (context != null)
                             // This is needed to clear the progress bar when operating on a row level
-                            MainFragment.startFetch(mVideo.rectype, mVideo.recordedid, null, false);
+                            startFetch(videoIndex);
                     } catch (IOException | XmlPullParserException e) {
                         Log.e(TAG, CLASS + " Exception ", e);
                     }
@@ -638,7 +633,7 @@ public class AsyncBackendCall implements Runnable {
                         }
                         xmlResult = XmlNode.fetch(urlString, "POST");
                         if (context != null)
-                            MainFragment.startFetch(type, mVideo.recordedid, null, false);
+                            startFetch(videoIndex);
                     } catch (IOException | XmlPullParserException e) {
                         Log.e(TAG, CLASS + " Exception ", e);
                     }
@@ -656,7 +651,7 @@ public class AsyncBackendCall implements Runnable {
                             type = VideoContract.VideoEntry.RECTYPE_RECORDING;
                             xmlResult = XmlNode.fetch(urlString, "POST");
                             if (context != null)
-                                MainFragment.startFetch(type, mVideo.recordedid, null, false);
+                                startFetch(videoIndex);
                         }
                     } catch (IOException | XmlPullParserException e) {
                         Log.e(TAG, CLASS + " Exception ", e);
@@ -687,7 +682,7 @@ public class AsyncBackendCall implements Runnable {
                         MainActivity.mainInstance.fbUpdateFromDB(mVideo.videoUrlPath);
 
                     if (context != null)
-                        MainFragment.startFetch(mVideo.rectype, mVideo.recordedid, null, false);
+                        startFetch(videoIndex);
                     // Fake out an XML node with true to pass back success status
                     xmlResult = new XmlNode();
                     xmlResult.setString("true");
@@ -1670,6 +1665,22 @@ public class AsyncBackendCall implements Runnable {
             xmlResult = XmlNode.safeFetch(urlString, "POST");
         }
         return xmlResult;
+    }
+
+    private void startFetch(int videoIndex) {
+        if (rowAdapter != null) {
+            if (videoIndex < rowAdapter.size() - 1) {
+                MainFragment.refreshDisplay = false;
+            }
+            else {
+                try {
+                    // sleep to ensure that all updates are done before the final screen update
+                    Thread.sleep(100 + 20 * rowAdapter.size());
+                } catch (InterruptedException ignored) { }
+                MainFragment.refreshDisplay = true;
+            }
+        }
+        MainFragment.startFetch(mVideo.rectype, mVideo.recordedid, null, false);
     }
 
     public static String nvl(String value) {
