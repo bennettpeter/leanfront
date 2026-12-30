@@ -224,7 +224,9 @@ public class CardPresenter extends Presenter {
         int height = res.getDimensionPixelSize(R.dimen.card_height);
         cardView.setMainImageDimensions(width, height);
         ImageOverlay image = (ImageOverlay) cardView.getMainImageView();
-        if (video.frameRate < 0 || video.lastPlay < 0) {
+        if ( (video.rectype == VideoContract.VideoEntry.RECTYPE_RECORDING
+                || video.rectype == VideoContract.VideoEntry.RECTYPE_VIDEO)
+              && (video.frameRate < 0 || video.lastPlay < 0) ) {
             setupPlayPos(video, image);
         }
         if (image != null) {
