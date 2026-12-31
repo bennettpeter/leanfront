@@ -305,7 +305,12 @@ public class AsyncMainLoader implements Runnable {
             orderby.append(COLUMN_AIRDATE).append(" ")
                     .append(ascdesc);
         }
-
+        // in recents, make sure video directories are sorted logically if
+        // they do not have dates, seasons or episodes
+        if (mType == TYPE_RECENTS) {
+            StringBuilder fnSort = makeTitleSort(COLUMN_FILENAME, '/');
+            orderby.append(", ").append(fnSort);
+        }
         // Add recordedid to sort for in case of duplicates or split recordings
         orderby.append(", ").append(COLUMN_RECORDEDID).append(" ")
                 .append(ascdesc);
