@@ -86,6 +86,7 @@ import androidx.leanback.widget.Presenter;
 import androidx.leanback.widget.Row;
 import androidx.leanback.widget.RowPresenter;
 import androidx.leanback.widget.SparseArrayObjectAdapter;
+import androidx.lifecycle.Lifecycle;
 import androidx.loader.app.LoaderManager;
 import androidx.loader.content.CursorLoader;
 import androidx.loader.content.Loader;
@@ -142,6 +143,7 @@ public class VideoDetailsFragment extends DetailsSupportFragment
     ActivityResultLauncher<Intent> startPlayForResult;
     private final Handler handler = new Handler(Looper.getMainLooper());
     private boolean firstResume = true;
+    private boolean refreshPending = false;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -149,9 +151,11 @@ public class VideoDetailsFragment extends DetailsSupportFragment
         startPlayForResult = registerForActivityResult(
                 new ActivityResultContracts.StartActivityForResult(),
                 result -> {
-                    if (mSelectedVideo.rectype != RECTYPE_CHANNEL) {
-                        handler.postDelayed( () ->
-                                onActionClicked(new Action(Video.ACTION_REFRESH)), 700);
+                    if (mSelectedVideo != null && mSelectedVideo.rectype != RECTYPE_CHANNEL) {
+                        refreshPending = true;
+                        if (getLifecycle().getCurrentState().isAtLeast(Lifecycle.State.RESUMED)) {
+                            handler.postDelayed(this::runPendingRefresh, 700);
+                        }
                     }
                 }
         );
@@ -232,12 +236,26 @@ public class VideoDetailsFragment extends DetailsSupportFragment
         super.onStop();
     }
 
+    private void runPendingRefresh() {
+        refreshPending = false;
+        if (mSelectedVideo != null && mSelectedVideo.rectype != RECTYPE_CHANNEL)
+            onActionClicked(new Action(Video.ACTION_REFRESH));
+    }
+
     @Override
     public void onResume() {
         updateBackground(mSelectedVideo.bgImageUrl);
         super.onResume();
-        if (!firstResume)
-            reload();
+        if (!firstResume) {
+            if (mSelectedVideo != null && mSelectedVideo.rectype != RECTYPE_CHANNEL) {
+                if (refreshPending)
+                    handler.postDelayed(this::runPendingRefresh, 700);
+                else
+                    onActionClicked(new Action(Video.ACTION_REFRESH));
+            } else {
+                reload();
+            }
+        }
         firstResume = false;
     }
 
